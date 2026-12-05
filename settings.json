@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "IRON_FARM",
   "bot-account": {
-    "username": "DarkZyroxBot1.0",
+    "username": "IRON_FARM",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "DarkZyroxBot1.0",
-    "port": 27778,
+    "ip": "BacchiFF.aternos.me",
+    "port": 55861,
     "version": "1.20.1",
     "try-creative": false
   },
@@ -32,8 +32,8 @@
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
-        "Subscribe to DarkZyroxYt!",
-        "Join DarkZyroxYT dc server https://discord.gg/8AHzsrMquH"
+        "WE ARE PRO",
+        "HEY GUYS"
       ]
     },
     "chat-log": true,
